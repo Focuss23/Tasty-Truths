@@ -4,19 +4,39 @@ project:
 
 website:
   title: "Tasty Truths"
+  favicon: images/tasty3_icon.png
+
   navbar:
+    pinned: true
+    logo: images/tasty3_icon.png
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Posts"
+        href: posts/
+      - text: "About"
+        href: about.qmd
     right:
-      - about.qmd
       - icon: github
         href: https://github.com/
       - icon: twitter
         href: https://twitter.com
+
+  page-footer:
+    left: "© 2025 Tasty Truths — Healthy food literacy for everyone."
+    right:
+      - icon: rss
+        href: index.xml
+
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      light: [cosmo, brand]
+      dark: [cyborg, brand]
     css: styles.css
+    toc: false
+    smooth-scroll: true
+    link-external-icon: true
+    link-external-newwindow: true
 
 editor: visual
-
